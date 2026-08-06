@@ -1,2 +1,13 @@
-# Tarea4_P3
-Tarea de programación III -  Pruebas Automatizadas con Selenium 
+# Library Management System
+
+Aplicación web desarrollada para la Tarea 4 de Programación III.
+
+## Tecnologías
+
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- Express
+- SQLite
+- Selenium WebDriver

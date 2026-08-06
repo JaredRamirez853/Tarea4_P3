@@ -1,0 +1,484 @@
+{
+  "stats": {
+    "suites": 5,
+    "tests": 7,
+    "passes": 7,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-08-06T02:23:46.900Z",
+    "end": "2026-08-06T02:24:02.630Z",
+    "duration": 15730,
+    "testsRegistered": 7,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "4636cb9d-c5c3-4ae5-a80e-11335761b38a",
+      "title": "",
+      "fullFile": "",
+      "file": "",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "96cb91ef-de10-4ac2-a742-c2bf9bf14a47",
+          "title": "HU-2 - Registrar libro",
+          "fullFile": "C:\\Users\\ramir\\Downloads\\LibraryManagementSystem\\Tarea4_P3\\selenium\\tests\\createBook.test.js",
+          "file": "\\tests\\createBook.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"HU-2 - Registrar libro\"",
+              "fullTitle": "HU-2 - Registrar libro \"before all\" hook in \"HU-2 - Registrar libro\"",
+              "timedOut": false,
+              "duration": 818,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await getDriver();",
+              "err": {},
+              "uuid": "a6ae308e-16a2-42ef-bf3c-e2d022837395",
+              "parentUUID": "96cb91ef-de10-4ac2-a742-c2bf9bf14a47",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"HU-2 - Registrar libro\"",
+              "fullTitle": "HU-2 - Registrar libro \"after all\" hook in \"HU-2 - Registrar libro\"",
+              "timedOut": false,
+              "duration": 193,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "6d97b4d7-f0eb-4003-9ef3-cf846a325f2c",
+              "parentUUID": "96cb91ef-de10-4ac2-a742-c2bf9bf14a47",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "Debe registrar un libro correctamente",
+              "fullTitle": "HU-2 - Registrar libro Debe registrar un libro correctamente",
+              "timedOut": false,
+              "duration": 2252,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.get(\"http://127.0.0.1:5500/frontend/login.html\");\n        await driver.findElement(By.id(\"username\")).sendKeys(\"admin\");\n        await driver.findElement(By.id(\"password\")).sendKeys(\"admin123\");\n        await driver.findElement(By.id(\"btnLogin\")).click();\n        await driver.wait(until.urlContains(\"books.html\"), 10000);\n        await driver.findElement(By.id(\"isbn\")).sendKeys(\"9781801812331\");\n        await driver.findElement(By.id(\"title\")).sendKeys(\"Selenium Testing\");\n        await driver.findElement(By.id(\"author\")).sendKeys(\"OpenAI\");\n        await driver.findElement(By.id(\"year\")).sendKeys(\"2025\");\n        await driver.findElement(By.id(\"category\")).sendKeys(\"Testing\");\n        await driver.findElement(By.id(\"btnSave\")).click();\n        await driver.sleep(1500);\n        const page = await driver.getPageSource();\n        assert(page.includes(\"Selenium Testing\"));",
+              "err": {},
+              "uuid": "a5dd33c6-e263-4203-bdd6-7ca834250739",
+              "parentUUID": "96cb91ef-de10-4ac2-a742-c2bf9bf14a47",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "a5dd33c6-e263-4203-bdd6-7ca834250739"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 2252,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "05d5135b-4b3b-40a5-b3d9-db4d1c7cc41a",
+          "title": "HU-5 - Eliminar libro",
+          "fullFile": "C:\\Users\\ramir\\Downloads\\LibraryManagementSystem\\Tarea4_P3\\selenium\\tests\\deleteBook.test.js",
+          "file": "\\tests\\deleteBook.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"HU-5 - Eliminar libro\"",
+              "fullTitle": "HU-5 - Eliminar libro \"before all\" hook in \"HU-5 - Eliminar libro\"",
+              "timedOut": false,
+              "duration": 866,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await getDriver();",
+              "err": {},
+              "uuid": "2c9bbccb-03e3-4d86-a59d-031b9b13779c",
+              "parentUUID": "05d5135b-4b3b-40a5-b3d9-db4d1c7cc41a",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"HU-5 - Eliminar libro\"",
+              "fullTitle": "HU-5 - Eliminar libro \"after all\" hook in \"HU-5 - Eliminar libro\"",
+              "timedOut": false,
+              "duration": 183,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "795e001c-dbe3-410b-a0b5-d6abfc57a4e8",
+              "parentUUID": "05d5135b-4b3b-40a5-b3d9-db4d1c7cc41a",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "Debe eliminar un libro",
+              "fullTitle": "HU-5 - Eliminar libro Debe eliminar un libro",
+              "timedOut": false,
+              "duration": 2104,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.get(\"http://127.0.0.1:5500/frontend/login.html\");\n        await driver.findElement(By.id(\"username\")).sendKeys(\"admin\");\n        await driver.findElement(By.id(\"password\")).sendKeys(\"admin123\");\n        await driver.findElement(By.id(\"btnLogin\")).click();\n        await driver.wait(until.urlContains(\"books.html\"), 10000);\n        await driver.findElement(By.css(\".delete\")).click();\n        await driver.switchTo().alert().accept();\n        await driver.sleep(1500);",
+              "err": {},
+              "uuid": "283f2414-5295-4330-af6a-14a986f18095",
+              "parentUUID": "05d5135b-4b3b-40a5-b3d9-db4d1c7cc41a",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "283f2414-5295-4330-af6a-14a986f18095"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 2104,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "a1166ea3-aeee-47b0-8923-e41e63ad612d",
+          "title": "HU-1 - Inicio de sesión",
+          "fullFile": "C:\\Users\\ramir\\Downloads\\LibraryManagementSystem\\Tarea4_P3\\selenium\\tests\\login.test.js",
+          "file": "\\tests\\login.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before each\" hook in \"HU-1 - Inicio de sesión\"",
+              "fullTitle": "HU-1 - Inicio de sesión \"before each\" hook in \"HU-1 - Inicio de sesión\"",
+              "timedOut": false,
+              "duration": 833,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await getDriver();",
+              "err": {},
+              "uuid": "852f3ee8-95ae-4583-baaa-fc1578db69d2",
+              "parentUUID": "a1166ea3-aeee-47b0-8923-e41e63ad612d",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after each\" hook in \"HU-1 - Inicio de sesión\"",
+              "fullTitle": "HU-1 - Inicio de sesión \"after each\" hook in \"HU-1 - Inicio de sesión\"",
+              "timedOut": false,
+              "duration": 201,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "2e197102-0a38-4114-aa62-861d514b5dfa",
+              "parentUUID": "a1166ea3-aeee-47b0-8923-e41e63ad612d",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "Camino feliz - Debe iniciar sesión correctamente",
+              "fullTitle": "HU-1 - Inicio de sesión Camino feliz - Debe iniciar sesión correctamente",
+              "timedOut": false,
+              "duration": 683,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.get(\"http://127.0.0.1:5500/frontend/login.html\");\n        await driver.findElement(By.id(\"username\")).clear();\n        await driver.findElement(By.id(\"username\")).sendKeys(\"admin\");\n        await driver.findElement(By.id(\"password\")).clear();\n        await driver.findElement(By.id(\"password\")).sendKeys(\"admin123\");\n        await driver.findElement(By.id(\"btnLogin\")).click();\n        await driver.wait(until.urlContains(\"books.html\"), 10000);\n        const currentUrl = await driver.getCurrentUrl();\n        assert.ok(currentUrl.includes(\"books.html\"));\n        if (!fs.existsSync(\"./screenshots\")) {\n            fs.mkdirSync(\"./screenshots\");\n        }\n        const screenshot = await driver.takeScreenshot();\n        fs.writeFileSync(\n            \"./screenshots/login-success.png\",\n            screenshot,\n            \"base64\"\n        );",
+              "err": {},
+              "uuid": "09168bc5-4fff-4df3-98c3-78527e4f1f5d",
+              "parentUUID": "a1166ea3-aeee-47b0-8923-e41e63ad612d",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Prueba negativa - Debe rechazar credenciales incorrectas",
+              "fullTitle": "HU-1 - Inicio de sesión Prueba negativa - Debe rechazar credenciales incorrectas",
+              "timedOut": false,
+              "duration": 472,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.get(\"http://127.0.0.1:5500/frontend/login.html\");\n        await driver.findElement(By.id(\"username\")).clear();\n        await driver.findElement(By.id(\"username\")).sendKeys(\"admin\");\n        await driver.findElement(By.id(\"password\")).clear();\n        await driver.findElement(By.id(\"password\")).sendKeys(\"incorrecta\");\n        await driver.findElement(By.id(\"btnLogin\")).click();\n        const message = driver.findElement(By.id(\"message\"));\n        await driver.wait(async () => {\n            return (await message.getText()) !== \"\";\n        }, 5000);\n        const text = await message.getText();\n        assert.strictEqual(text, \"Usuario o contraseña incorrectos.\");\n        const screenshot = await driver.takeScreenshot();\n        fs.writeFileSync(\n            \"./screenshots/login-invalid.png\",\n            screenshot,\n            \"base64\"\n        );",
+              "err": {},
+              "uuid": "3543570e-b718-4b32-947a-319bff553233",
+              "parentUUID": "a1166ea3-aeee-47b0-8923-e41e63ad612d",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Prueba de límites - Debe validar campos vacíos",
+              "fullTitle": "HU-1 - Inicio de sesión Prueba de límites - Debe validar campos vacíos",
+              "timedOut": false,
+              "duration": 433,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.get(\"http://127.0.0.1:5500/frontend/login.html\");\n        await driver.findElement(By.id(\"username\")).clear();\n        await driver.findElement(By.id(\"password\")).clear();\n        await driver.findElement(By.id(\"btnLogin\")).click();\n        const message = driver.findElement(By.id(\"message\"));\n        await driver.wait(async () => {\n            return (await message.getText()) !== \"\";\n        }, 5000);\n        const text = await message.getText();\n        assert.strictEqual(text, \"Todos los campos son obligatorios.\");\n        const screenshot = await driver.takeScreenshot();\n        fs.writeFileSync(\n            \"./screenshots/login-empty-fields.png\",\n            screenshot,\n            \"base64\"\n        );",
+              "err": {},
+              "uuid": "fa9f1be0-8013-40b2-ad10-d236e3183632",
+              "parentUUID": "a1166ea3-aeee-47b0-8923-e41e63ad612d",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "09168bc5-4fff-4df3-98c3-78527e4f1f5d",
+            "3543570e-b718-4b32-947a-319bff553233",
+            "fa9f1be0-8013-40b2-ad10-d236e3183632"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1588,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "f3ff1fca-cf27-4b93-9839-a37e7bbdd882",
+          "title": "HU-3 - Consultar libros",
+          "fullFile": "C:\\Users\\ramir\\Downloads\\LibraryManagementSystem\\Tarea4_P3\\selenium\\tests\\readBooks.test.js",
+          "file": "\\tests\\readBooks.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"HU-3 - Consultar libros\"",
+              "fullTitle": "HU-3 - Consultar libros \"before all\" hook in \"HU-3 - Consultar libros\"",
+              "timedOut": false,
+              "duration": 851,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await getDriver();",
+              "err": {},
+              "uuid": "6a88aa1f-c5d1-486a-bb08-350c7a43be18",
+              "parentUUID": "f3ff1fca-cf27-4b93-9839-a37e7bbdd882",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"HU-3 - Consultar libros\"",
+              "fullTitle": "HU-3 - Consultar libros \"after all\" hook in \"HU-3 - Consultar libros\"",
+              "timedOut": false,
+              "duration": 201,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "52f7831c-9b9c-4b91-b525-7cf4c38b7f5e",
+              "parentUUID": "f3ff1fca-cf27-4b93-9839-a37e7bbdd882",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "Debe visualizar el catálogo",
+              "fullTitle": "HU-3 - Consultar libros Debe visualizar el catálogo",
+              "timedOut": false,
+              "duration": 475,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.get(\"http://127.0.0.1:5500/frontend/login.html\");\n        await driver.findElement(By.id(\"username\")).sendKeys(\"admin\");\n        await driver.findElement(By.id(\"password\")).sendKeys(\"admin123\");\n        await driver.findElement(By.id(\"btnLogin\")).click();\n        await driver.wait(until.urlContains(\"books.html\"), 10000);\n        const table = await driver.findElement(By.id(\"booksTable\"));\n        assert(await table.isDisplayed());",
+              "err": {},
+              "uuid": "b89eab0d-8cea-49f3-8461-c49847ca92c1",
+              "parentUUID": "f3ff1fca-cf27-4b93-9839-a37e7bbdd882",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "b89eab0d-8cea-49f3-8461-c49847ca92c1"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 475,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        },
+        {
+          "uuid": "e166d9db-5cca-4ae8-a277-5fe388a7968c",
+          "title": "HU-4 - Editar libro",
+          "fullFile": "C:\\Users\\ramir\\Downloads\\LibraryManagementSystem\\Tarea4_P3\\selenium\\tests\\updateBook.test.js",
+          "file": "\\tests\\updateBook.test.js",
+          "beforeHooks": [
+            {
+              "title": "\"before all\" hook in \"HU-4 - Editar libro\"",
+              "fullTitle": "HU-4 - Editar libro \"before all\" hook in \"HU-4 - Editar libro\"",
+              "timedOut": false,
+              "duration": 817,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "driver = await getDriver();",
+              "err": {},
+              "uuid": "18b7cc13-5bc4-456b-8456-b533a1239e23",
+              "parentUUID": "e166d9db-5cca-4ae8-a277-5fe388a7968c",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "afterHooks": [
+            {
+              "title": "\"after all\" hook in \"HU-4 - Editar libro\"",
+              "fullTitle": "HU-4 - Editar libro \"after all\" hook in \"HU-4 - Editar libro\"",
+              "timedOut": false,
+              "duration": 193,
+              "state": null,
+              "speed": null,
+              "pass": false,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.quit();",
+              "err": {},
+              "uuid": "eed2e42a-bf51-460e-9a39-813d3bd7736e",
+              "parentUUID": "e166d9db-5cca-4ae8-a277-5fe388a7968c",
+              "isHook": true,
+              "skipped": false
+            }
+          ],
+          "tests": [
+            {
+              "title": "Debe editar un libro",
+              "fullTitle": "HU-4 - Editar libro Debe editar un libro",
+              "timedOut": false,
+              "duration": 2129,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "await driver.get(\"http://127.0.0.1:5500/frontend/login.html\");\n        await driver.findElement(By.id(\"username\")).sendKeys(\"admin\");\n        await driver.findElement(By.id(\"password\")).sendKeys(\"admin123\");\n        await driver.findElement(By.id(\"btnLogin\")).click();\n        await driver.wait(until.urlContains(\"books.html\"), 10000);\n        await driver.findElement(By.css(\".edit\")).click();\n        const title = await driver.findElement(By.id(\"title\"));\n        await title.clear();\n        await title.sendKeys(\"Updated Book\");\n        await driver.findElement(By.id(\"btnSave\")).click();\n        await driver.sleep(1500);",
+              "err": {},
+              "uuid": "1d9cc9f1-3eb1-4e37-9e45-54d959b40907",
+              "parentUUID": "e166d9db-5cca-4ae8-a277-5fe388a7968c",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "1d9cc9f1-3eb1-4e37-9e45-54d959b40907"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 2129,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 30000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "11.8.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "8.0.1"
+    },
+    "marge": {
+      "options": null,
+      "version": "6.3.2"
+    }
+  }
+}
